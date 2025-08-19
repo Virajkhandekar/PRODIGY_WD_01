@@ -4,25 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Interactive Navigation Menu</title>
-  
-  <!-- CSS Styling -->
   <style>
-    /* Reset default margin */
     body, html {
       margin: 0;
       padding: 0;
       font-family: Arial, sans-serif;
       scroll-behavior: smooth;
     }
-
-    /* Background image for whole page */
     body {
       background: url('https://picsum.photos/id/1018/1600/900') no-repeat center center fixed;
       background-size: cover;
-      min-height: 200vh; /* Extra scroll space */
+      min-height: 200vh;
     }
-
-    /* Navigation bar container */
     nav {
       position: fixed;
       top: 0;
@@ -35,26 +28,18 @@
       transition: background-color 0.3s ease, box-shadow 0.3s ease;
       z-index: 1000;
     }
-
-    /* Default nav background is transparent */
     nav.transparent {
       background: rgba(0, 0, 0, 0.2);
     }
-
-    /* Nav background after scroll */
     nav.scrolled {
       background: rgba(0, 0, 0, 0.9);
       box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
     }
-
-    /* Logo/Brand */
     .logo {
       font-size: 1.6rem;
       font-weight: bold;
       color: #fff;
     }
-
-    /* Nav menu items */
     ul {
       list-style: none;
       margin: 0;
@@ -75,15 +60,11 @@
       border-radius: 5px;
       transition: background 0.3s, color 0.3s, transform 0.3s;
     }
-
-    /* Hover effect */
     ul li a:hover {
       background: #ff9800;
       color: #000;
       transform: scale(1.05);
     }
-
-    /* Some sections for scrolling */
     section {
       height: 100vh;
       padding: 60px;
@@ -115,8 +96,6 @@
   </style>
 </head>
 <body>
-
-  <!-- Navigation Bar -->
   <nav class="transparent" id="navbar">
     <div class="logo">My Website</div>
     <ul>
@@ -126,14 +105,11 @@
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
-
-  <!-- Page Sections -->
   <section id="home">Welcome to Home</section>
   <section id="about">About Us</section>
   <section id="services">Our Services</section>
   <section id="contact">Contact Us</section>
 
-  <!-- JavaScript for Scroll Effect -->
   <script>
     const navbar = document.getElementById("navbar");
 
@@ -150,3 +126,4 @@
 
 </body>
 </html>
+
